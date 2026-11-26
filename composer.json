@@ -7,7 +7,7 @@
     "require": {
         "php": "^8.3",
         "guzzlehttp/guzzle": "8.0.1.0",
-        "laravel/framework": "13.30.0.0",
+        "laravel/framework": "13.44.*",
         "laravel/horizon": "^v5.50.1",
         "laravel/tinker": "^3.0",
         "php-tuf/php-tuf": "1.1.0",
